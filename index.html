@@ -3,7 +3,7 @@
 
 
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
-<title>Documento sin título</title>
+<title>Documento sin tÃ­tulo</title>
 <style type="text/css">
 <!--
 body {
@@ -72,10 +72,10 @@ google_color_url = "000000";
 <table width="100%" border="0">
   <tbody><tr>
     <td width="45%"><blockquote class="Estilo8">
-      <p><strong><a href="#m13_1">13.1.</a></strong> <a href="#m13_1">INTRODUCCIÓN</a></p>
-      <p><strong><a href="#m13_2">13.2. </a></strong><a href="#m13_2">CREACIÓN Y EDICIÓN DE JOBS</a></p>
+      <p><strong><a href="#m13_1">13.1.</a></strong> <a href="#m13_1">INTRODUCCIÃ“N</a></p>
+      <p><strong><a href="#m13_2">13.2. </a></strong><a href="#m13_2">CREACIÃ“N Y EDICIÃ“N DE JOBS</a></p>
       <p><strong><a href="#m13_3">13.3.</a></strong> <a href="#m13_3">TRANSFERENCIA DE DATOS Y AUTORIZACIONES</a></p>
-      <strong><a href="#m13_4">13.4.</a></strong> <a href="#m13_4">GENERACIÓN AUTOMÁTICA DE JOBS</a></blockquote></td>
+      <strong><a href="#m13_4">13.4.</a></strong> <a href="#m13_4">GENERACIÃ“N AUTOMÃTICA DE JOBS</a></blockquote></td>
     <td width="55%"><!-- Inicio Anuncios Google -->
         <script type="text/javascript"><!--
 google_ad_client = "pub-2904976271366433";
@@ -97,35 +97,35 @@ google_ad_height = 250;
   </blockquote>
 </div>
 <div align="justify">
-  <blockquote class="Estilo35"><a name="m13_1"><strong>13.1.</strong></a><strong> INTRODUCCIÓN:</strong>
-    <ul><li><strong>Jobs:</strong><strong></strong>Pueden ejecutarse en Abap/4 programas <strong>sin</strong>diálogo con el usuario, es decir, en background: Los <strong>jobs</strong>.
-Están completamente integrados en el sistema SAP. Son sencillos de usar
+  <blockquote class="Estilo35"><a name="m13_1"><strong>13.1.</strong></a><strong> INTRODUCCIÃ“N:</strong>
+    <ul><li><strong>Jobs:</strong><strong></strong>Pueden ejecutarse en Abap/4 programas <strong>sin</strong>diÃ¡logo con el usuario, es decir, en background: Los <strong>jobs</strong>.
+EstÃ¡n completamente integrados en el sistema SAP. Son sencillos de usar
 y permiten proceso distribuido y operaciones paralelas,<strong> sin</strong>
-que sea necesario un lenguaje de control de jobs específico. Permiten
+que sea necesario un lenguaje de control de jobs especÃ­fico. Permiten
 planificar y procesar programas Abap/4 en background. Los trabajos
 pueden ser visualizados y mantenidos. <strong>Fases</strong> de un job: job scheduling, job processing, job overview.<br>
     </li>
-      <li><strong>Tareas o procesos:</strong> Desde una sesión de usuario se puede llamar al &#8216;módulo&#8217; del sistema encargado de despachar las diferentes tareas (el &#8220;<strong>dispatcher</strong>&#8221;). Hay <strong>3 tipos</strong> de tareas: dialog, update y batch. Se diferencian entre sí respecto a la estrategia de &#8220;dispatching&#8221; usada. <strong>SAP</strong> trabajando es una colección de tareas en proceso.<br>
+      <li><strong>Tareas o procesos:</strong> Desde una sesiÃ³n de usuario se puede llamar al &#8216;mÃ³dulo&#8217; del sistema encargado de despachar las diferentes tareas (el &#8220;<strong>dispatcher</strong>&#8221;). Hay <strong>3 tipos</strong> de tareas: dialog, update y batch. Se diferencian entre sÃ­ respecto a la estrategia de &#8220;dispatching&#8221; usada. <strong>SAP</strong> trabajando es una colecciÃ³n de tareas en proceso.<br>
       </li>
       <li><strong>Flujo de proceso:</strong> Un job es una <strong>secuencia</strong> de &#8220;<strong>steps</strong>&#8221; o pasos a ser planificados. Un &#8220;<strong>step</strong>&#8221;
 es el procesamiento de un programa individual, con un juego de
-parámetros (una variante). Es decir, un job es una secuencia de
+parÃ¡metros (una variante). Es decir, un job es una secuencia de
 programas a ejecutar (en particular puede ser 1 solo). Cada uno de
 ellos se va ejecutando en background, <strong>en orden</strong>, y se
 va devolviendo el control al job cuando acaban, para lanzar el
 siguiente, ... Se usa la memoria global de Abap para pasar el contenido
 de campos, registros y tablas internas a &#8220;steps&#8221; subsiguientes, a
-aquellas variables que estén declaradas en varios &#8220;steps&#8221; o programas.
+aquellas variables que estÃ©n declaradas en varios &#8220;steps&#8221; o programas.
 Al final termina totalmente el job y se devuelve el control al sistema.<br>
         <br>
       </li>
     </ul>
-    <p name="m13_2"><a name="m13_2"></a><strong>13.2.</strong><strong> CREACIÓN Y EDICIÓN DE JOBs:</strong></p>
-    <ul><li><strong>Creación de un job:</strong> Se usa la función <strong>Define Job</strong> del módulo básico (<strong>BC</strong>) de SAP. Se accede a ella por menú: <strong>Sistema &#8211; Servicios &#8211; Jobs</strong>, o bien por<strong> Sistema &#8211; Servicios &#8211; Reporting &#8211; Programa &#8211; Jobs en background</strong> (transacción <strong>SM36</strong>). Se debe dar un nombre (cualquiera) para el job y los nombres de los programas a ejecutar. Después se <strong>planifica</strong> (dar fecha y hora de inicio) y se <strong>graba</strong>. La fechas de inicio y ejecución periódica, y los parámetros de impresión se pueden fijar permanentemente. Mediante la <strong>clase</strong> de job se pueden clasificar los jobs por prioridad y tipo.<br>
+    <p name="m13_2"><a name="m13_2"></a><strong>13.2.</strong><strong> CREACIÃ“N Y EDICIÃ“N DE JOBs:</strong></p>
+    <ul><li><strong>CreaciÃ³n de un job:</strong> Se usa la funciÃ³n <strong>Define Job</strong> del mÃ³dulo bÃ¡sico (<strong>BC</strong>) de SAP. Se accede a ella por menÃº: <strong>Sistema &#8211; Servicios &#8211; Jobs</strong>, o bien por<strong> Sistema &#8211; Servicios &#8211; Reporting &#8211; Programa &#8211; Jobs en background</strong> (transacciÃ³n <strong>SM36</strong>). Se debe dar un nombre (cualquiera) para el job y los nombres de los programas a ejecutar. DespuÃ©s se <strong>planifica</strong> (dar fecha y hora de inicio) y se <strong>graba</strong>. La fechas de inicio y ejecuciÃ³n periÃ³dica, y los parÃ¡metros de impresiÃ³n se pueden fijar permanentemente. Mediante la <strong>clase</strong> de job se pueden clasificar los jobs por prioridad y tipo.<br>
     </li>
-      <li><strong>Edición de un job:</strong> Se usa la función <strong>Job Overview</strong>. Se accede a ella por menú:<strong> Sistema &#8211; Servicios &#8211; Lista de jobs</strong>, o bien por<strong> Ir a &#8211; Job Overview</strong> (transacción <strong>SM37</strong>). Se pueden <strong>extender</strong> jobs ya creados previamente con &#8220;<strong>steps</strong>&#8221; adicionales, es decir, añadir nuevos programas al job.<br>
+      <li><strong>EdiciÃ³n de un job:</strong> Se usa la funciÃ³n <strong>Job Overview</strong>. Se accede a ella por menÃº:<strong> Sistema &#8211; Servicios &#8211; Lista de jobs</strong>, o bien por<strong> Ir a &#8211; Job Overview</strong> (transacciÃ³n <strong>SM37</strong>). Se pueden <strong>extender</strong> jobs ya creados previamente con &#8220;<strong>steps</strong>&#8221; adicionales, es decir, aÃ±adir nuevos programas al job.<br>
       </li>
-      <li><strong>Log:</strong> El log de un job contiene todos los <strong>mensajes</strong> visualizables con la sentencia Abap/4 <strong>MESSAGE</strong> (todos los tipos de mensaje), así como mensajes internos del sistema que se verían si la ejecución fuera <strong>on-line</strong>, no en background. También queda reflejada la hora de inicio y la hora de finalización del job. Los <strong>textos</strong> que los programas (&#8220;steps&#8221;) del job escriban con <strong>WRITE</strong>, al ejecutarlos en segundo plano son almacenados en el &#8220;<strong>Spool file</strong>&#8221;. La impresión de los mismos puede ser fijada también en el proceso de planificación.<br>
+      <li><strong>Log:</strong> El log de un job contiene todos los <strong>mensajes</strong> visualizables con la sentencia Abap/4 <strong>MESSAGE</strong> (todos los tipos de mensaje), asÃ­ como mensajes internos del sistema que se verÃ­an si la ejecuciÃ³n fuera <strong>on-line</strong>, no en background. TambiÃ©n queda reflejada la hora de inicio y la hora de finalizaciÃ³n del job. Los <strong>textos</strong> que los programas (&#8220;steps&#8221;) del job escriban con <strong>WRITE</strong>, al ejecutarlos en segundo plano son almacenados en el &#8220;<strong>Spool file</strong>&#8221;. La impresiÃ³n de los mismos puede ser fijada tambiÃ©n en el proceso de planificaciÃ³n.<br>
         <br>
       </li>
     </ul>
@@ -136,24 +136,24 @@ Al final termina totalmente el job y se devuelve el control al sistema.<br>
       </strong>Con las sentencias <strong>EXPORT</strong> e <strong>IMPORT</strong> se <strong>transfieren</strong> datos entre <strong>dos</strong>
 programas Abap/4 incluidos en la misma cadena de llamada. &#8216;nombre1&#8217;, &#8230;
 son los nombres de los campos, variables y tablas internas que se
-desean almacenar en la memoria global (entonces serán importables)<br>
+desean almacenar en la memoria global (entonces serÃ¡n importables)<br>
       </li>
       <li><strong>IMPORT</strong> nombre1 nombre2 ... <strong>FROM MEMORY</strong><strong>.<br>
       </strong>Con esta sentencia otro programa puede <strong>recoger</strong>
 los valores de los objetos antes guardados. En ambos programas dichos
 objetos deben ser declarados igual (en tipo, longitud y estructura). Se
-puede usar la opción <strong>ID</strong> id para hacer referencia a objetos con diferentes identificaciones. Sólo si la memoria global está vacía, tras <strong>IMPORT</strong> el campo del sistema <strong>SY-SUBRC</strong> valdrá 0.<br>
+puede usar la opciÃ³n <strong>ID</strong> id para hacer referencia a objetos con diferentes identificaciones. SÃ³lo si la memoria global estÃ¡ vacÃ­a, tras <strong>IMPORT</strong> el campo del sistema <strong>SY-SUBRC</strong> valdrÃ¡ 0.<br>
       </li>
-      <li><strong>Autorizaciones</strong> para los procesos de background: Las funciones individuales están protegidas por los objetos <strong>S_BTCH_JOB</strong> (actividades del job): <strong>DELE</strong> (borrar job), <strong>PLAN</strong> (planificar job), <strong>SHOW</strong> (mostrar job), <strong>RELE</strong> (release o liberar job), <strong>LIST</strong> (mostrar la lista de jobs), <strong>PROT</strong> (mostrar la lista de jobs protegidos). Dichos objetos <strong>S_BTCH_JOB</strong> son procesados durante la creación del job por el objeto <strong>S_BTCH_NAM</strong>: nombre de usuario que puede especificarse cuando se planifica un job. En este momento también pueden indicarse en <strong>S_PROGRAM</strong> (grupo de autorización y acciones de usuario) programas que pertenezcan al grupo de autorización.<br>
+      <li><strong>Autorizaciones</strong> para los procesos de background: Las funciones individuales estÃ¡n protegidas por los objetos <strong>S_BTCH_JOB</strong> (actividades del job): <strong>DELE</strong> (borrar job), <strong>PLAN</strong> (planificar job), <strong>SHOW</strong> (mostrar job), <strong>RELE</strong> (release o liberar job), <strong>LIST</strong> (mostrar la lista de jobs), <strong>PROT</strong> (mostrar la lista de jobs protegidos). Dichos objetos <strong>S_BTCH_JOB</strong> son procesados durante la creaciÃ³n del job por el objeto <strong>S_BTCH_NAM</strong>: nombre de usuario que puede especificarse cuando se planifica un job. En este momento tambiÃ©n pueden indicarse en <strong>S_PROGRAM</strong> (grupo de autorizaciÃ³n y acciones de usuario) programas que pertenezcan al grupo de autorizaciÃ³n.<br>
         <br>
       </li>
     </ul>
-    <p name="m13_4"><a name="m13_4"></a><strong>13.4.</strong><strong> GENERACIÓN AUTOMÁTICA DE JOBS:
+    <p name="m13_4"><a name="m13_4"></a><strong>13.4.</strong><strong> GENERACIÃ“N AUTOMÃTICA DE JOBS:
       </strong></p>
     <ul>
-      <li>Un programa Abap/4 puede <strong>generar</strong> un job automáticamente, en lugar de hacerlo el usuario manualmente mediante transacciones o por menú. Mediante <strong>módulos de función</strong> específicos, el programa puede abrir un job (<strong>JOB_OPEN</strong>), insertar steps en un job (<strong>JOB_SUBMIT</strong>) y cerrar un job (<strong>JOB_CLOSE</strong>). Hay otras funciones relacionadas: mostrar el log del job, leerlo, copiar el job, borrarlo, editar un job (<strong>JOB_OVERVIEW</strong>), disparar un evento (<strong>TRIGGER_EVENT</strong>), chequear el disparo de un evento (<strong>CHECK_EVENT_NAME</strong>).<br>
+      <li>Un programa Abap/4 puede <strong>generar</strong> un job automÃ¡ticamente, en lugar de hacerlo el usuario manualmente mediante transacciones o por menÃº. Mediante <strong>mÃ³dulos de funciÃ³n</strong> especÃ­ficos, el programa puede abrir un job (<strong>JOB_OPEN</strong>), insertar steps en un job (<strong>JOB_SUBMIT</strong>) y cerrar un job (<strong>JOB_CLOSE</strong>). Hay otras funciones relacionadas: mostrar el log del job, leerlo, copiar el job, borrarlo, editar un job (<strong>JOB_OVERVIEW</strong>), disparar un evento (<strong>TRIGGER_EVENT</strong>), chequear el disparo de un evento (<strong>CHECK_EVENT_NAME</strong>).<br>
       </li>
-      <li><strong>JOB_OPEN:</strong><strong>Abre</strong> un job, identificado por su &#8216;<strong>jobname</strong>&#8217;. Tras la ejecución del job el sistema devuelve un número de job para éste. 
+      <li><strong>JOB_OPEN:</strong><strong>Abre</strong> un job, identificado por su &#8216;<strong>jobname</strong>&#8217;. Tras la ejecuciÃ³n del job el sistema devuelve un nÃºmero de job para Ã©ste. 
         <table width="50%" border="0">
           <tbody><tr>
             <td bgcolor="#ffffff"><pre class="Estilo19">
@@ -162,7 +162,7 @@ CALL FUNCTION 'JOB_OPEN'
 *   DELANFREP              = ' '       "borrar report interno
     jobname                =           "nombre del job
 * IMPORTING
-*   JOBCOUNT               =           "número de job devuelto
+*   JOBCOUNT               =           "nÃºmero de job devuelto
 * EXCEPTIONS
 *   CANT_CREATE_JOB        = 1
 *   INVALID_JOB_DATA       = 2
@@ -177,17 +177,17 @@ CALL FUNCTION 'JOB_OPEN'
       </li>
     </ul>
     <ul>
-      <li><strong>JOB_SUBMIT:</strong> Se usa para <strong>añadir</strong> un &#8220;<strong>step</strong>&#8221; a un job, especificando todos los parámetros de entrada (<strong>EXPORTING</strong>) del mismo. Con la sentencia <strong>SUBMIT </strong>&#8230;<strong> WITH</strong> puede especificarse un conjunto de parámetros de selección para el job. 
+      <li><strong>JOB_SUBMIT:</strong> Se usa para <strong>aÃ±adir</strong> un &#8220;<strong>step</strong>&#8221; a un job, especificando todos los parÃ¡metros de entrada (<strong>EXPORTING</strong>) del mismo. Con la sentencia <strong>SUBMIT </strong>&#8230;<strong> WITH</strong> puede especificarse un conjunto de parÃ¡metros de selecciÃ³n para el job. 
         <table width="50%" border="0">
           <tbody><tr>
             <td bgcolor="#ffffff"><pre class="Estilo19">
 CALL FUNCTION 'JOB_SUBMIT'
   EXPORTING
     authcknam                         =        "nombre del usuario propietario del job
-    jobcount                          =        "número de job
+    jobcount                          =        "nÃºmero de job
     jobname                           =        "nombre del job
 *   REPORT                            = ' '    "nombre del report (el "step")
-*   VARIANT                           = ' '    "variante de ejecución del report
+*   VARIANT                           = ' '    "variante de ejecuciÃ³n del report
 * EXCEPTIONS
 *   INVALID_JOBDATA                   = 1
 *   JOBNAME_MISSING                   = 2
@@ -201,18 +201,18 @@ CALL FUNCTION 'JOB_SUBMIT'
     </ul>
     <ul>
       <li><strong>JOB_CLOSE:</strong> Se usa para <strong>cerrar</strong>
-la planificación de un job, que quedará listo para ejecutarse. Es
-obligatorio dar su nombre y número de job. Si no se especificó la fecha
-y hora de inicio en <strong>JOB_OPEN</strong>, puede hacerse en <strong>JOB_CLOSE</strong> (para que se ejecute inmediatamente necesita marcarse &#8216;<strong>X</strong>&#8217; en el parámetro <strong>strtimmed</strong>). 
+la planificaciÃ³n de un job, que quedarÃ¡ listo para ejecutarse. Es
+obligatorio dar su nombre y nÃºmero de job. Si no se especificÃ³ la fecha
+y hora de inicio en <strong>JOB_OPEN</strong>, puede hacerse en <strong>JOB_CLOSE</strong> (para que se ejecute inmediatamente necesita marcarse &#8216;<strong>X</strong>&#8217; en el parÃ¡metro <strong>strtimmed</strong>). 
         <table width="50%" border="0">
           <tbody><tr>
             <td bgcolor="#ffffff"><pre class="Estilo19">
   CALL FUNCTION 'JOB_CLOSE'
     EXPORTING
-      jobcount             =          "número de jo
+      jobcount             =          "nÃºmero de jo
       jobname              =          "nombre del job
 *     SDLSTRTDT            = NO_DATE  "nombre del report (el "step")
-*     SDLSTRTTM            = NO_TIME  "variante de ejecución del report
+*     SDLSTRTTM            = NO_TIME  "variante de ejecuciÃ³n del report
 *     STRTIMMED            = ' '      "flag de inicio inmediato
 *   EXCEPTIONS
 *     INVALID_STARTDATE    = 1
